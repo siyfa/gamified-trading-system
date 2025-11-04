@@ -77,8 +77,9 @@ Once it's running, head over to `http://localhost:8080` and you're good to go.
 ### API Documentation
 
 I set up Swagger, so you can check out all the endpoints interactively:
-- Swagger UI: `http://localhost:8080/swagger-ui.html`
+- Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 - OpenAPI JSON: `http://localhost:8080/v3/api-docs`
+- OpenAPI YAML: `http://localhost:8080/v3/api-docs.yaml` (if you prefer YAML)
 
 **Quick note**: All IDs (users, assets, orders, etc.) are auto-generated UUIDs. No need to create them yourself.
 
